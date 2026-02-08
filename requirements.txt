@@ -1,0 +1,5 @@
+opencv-python==4.13.0.92
+dlib==19.24.1
+numpy==1.24.4
+scipy==1.17.0
+imutils==0.5.4
